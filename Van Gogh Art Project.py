@@ -1,11 +1,14 @@
 # 1.1.9 Art Project of Van Gogh
+from tkinter import Image
 import turtle as trtl
 painter = trtl.Turtle()
+
 
 # Creat background of sky
 wn = trtl.Screen()
 wn.bgcolor("mediumblue")
 painter.speed(0)
+wn.addshape("ezgif-8a7a5373270cb075.gif")
 
 # Draw the moon and its glow
 painter.penup()
@@ -102,6 +105,20 @@ for i in range(18):
     painter.circle(25, -150)
     direction = direction - 2
     thickness = thickness + 0.1
+
+
+Robot = trtl.Turtle()
+Robot.hideturtle()
+Robot.color("white")
+Robot.penup()
+Robot.goto(-400,300)
+Robot.showturtle()
+Robot.shape("ezgif-8a7a5373270cb075.gif")
+Robot.shapesize(5)
+Robot.speed(1)
+Robot.goto(-500,300)
+Robot.forward(10000)
+
 
 
 wn.mainloop()
